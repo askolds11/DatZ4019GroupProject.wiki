@@ -10,3 +10,8 @@ You can do this in Android Studio by going to Top Bar -> Build -> Make Project (
 # Running the app
 
 After generating the code, you should simply be able to Run the app - whether it's an emulator or your device connected through ADB.
+
+# TLDR
+1. Build the project - Top bar -> Build -> Make project.
+* This might result in an error - that's fine
+1. Run the app
