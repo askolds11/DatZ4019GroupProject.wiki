@@ -13,5 +13,5 @@ After generating the code, you should simply be able to Run the app - whether it
 
 # TLDR
 1. Build the project - Top bar -> Build -> Make project.
-* This might result in an error - that's fine
+   * This might result in an error - that's fine
 1. Run the app
