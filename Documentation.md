@@ -13,7 +13,7 @@
 - Ability to track elapsed time of events.
   - Calculates elapsed time of events based on the event instances starting time (when the event was marked as being tracked) and current local time.
 - Ability to view history of tracked active events
-.  - Selects all event time instances from the database and displays this list, with a calculated elapsed time for each event time instance.
+  - Selects all event time instances from the database and displays this list, with a calculated elapsed time for each event time instance.
 - Ability to change color theme
   - Changes the app’s color theme (background) between light, dark, and system default.
 - Ability to change app language
