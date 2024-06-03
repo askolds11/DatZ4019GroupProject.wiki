@@ -1,5 +1,5 @@
 # Documentation
-## Requirement Specification
+## Requirements
 - Ability to create an event instance,
 - Ability to edit and update event instances,
 - Ability to delete event instances,
