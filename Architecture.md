@@ -19,4 +19,6 @@ The presentation layer contains all the views, view models and related stuff - e
 The database scripts are saved in src/main/sqldelight/com/grupacetri/oopprojekts directory as functions of SQLDelight queries that have parameters for later input. These are used to generate the required Kotlin classes and functions.
 
 # Dependency Injection
-To link the layers and provide dependencies the project uses [kotlin-inject](https://github.com/evant/kotlin-inject) as the dependency injection framework. The IDE might show errors, as to create components it needs to generate a create method - to fix this you need to build the project once.
+To link the layers and provide dependencies the project uses [kotlin-inject](https://github.com/evant/kotlin-inject) as the dependency injection framework. The IDE might show errors, as to create components it needs to generate a create method. To fix this, build the project once – all necessary dependencies are generated automatically.
+
+This process is not necessary when installing the app on an Android device – the installation process manages all necessary assets.
