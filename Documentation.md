@@ -20,3 +20,14 @@
 > Changes the app’s language between Latvian, English and system default. If system default language is neither Latvian nor English, changes the app’s language to English.
 ### Navigation between history, event and settings tabs
 > Allows user to switch between event instance list, event time instance list/history, and app settings.
+
+
+## System Design Description
+### Static Description
+-
+
+### Deployment Diagram
+-
+
+### Dynamic Description 
+- 
