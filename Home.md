@@ -1,4 +1,4 @@
-#Documentation: DatZ4019GroupProject
+# DatZ4019GroupProject
 ## Project Concept
 The OOP Project is a time-keeping application that records tasks and the time spent on them. It was inspired by [Simple Time Tracker](https://play.google.com/store/apps/details?id=com.razeeman.util.simpletimetracker), an app used by one of our team members. 
 
