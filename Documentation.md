@@ -1,5 +1,4 @@
-# Documentation
-## Requirements
+# Requirements
 ### Event instance creation
 > Takes a required input of name and active status, and optional input of event comment and color, and saves this data to the local database.
 ### Event instance editing and updating
