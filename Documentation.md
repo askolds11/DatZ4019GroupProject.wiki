@@ -1,5 +1,5 @@
 # Requirements
-## Event view
+## Event list view
 ### Event instance creation
 > Takes a required input of name and active status, and optional input of event comment and color, and saves this data to the local database.
 ### View of all events
