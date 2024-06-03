@@ -22,7 +22,7 @@
 > Allows user to switch between event instance list, event time instance list/history, and app settings.
 
 
-## System Design Description
+## System Design Description - UML diagrams
 ### Static Description
 -
 
