@@ -1,1 +1,10 @@
-Welcome to the DatZ4019GroupProject wiki!
+#Documentation: DatZ4019GroupProject
+## Project Concept
+The OOP Project is a time-keeping application that records tasks and the time spent on them. It was inspired by [Simple Time Tracker](https://play.google.com/store/apps/details?id=com.razeeman.util.simpletimetracker), an app used by one of our team members. 
+
+Users can create new events to track and have the ability to monitor multiple events simultaneously, recording the time spent on each one. When an activity is completed, users can end the tracking. The event history feature allows users to review which events were tracked and the amount of time spent on them, as well as the date the event was active. 
+
+This application is developed using [Kotlin](https://kotlinlang.org/). The frontend is built with [JetPack Compose](https://developer.android.com/develop/ui/compose), and the database is implemented with [SQLite](https://developer.android.com/kotlin/multiplatform/sqlite). The chosen IDE for this project is [Android Studio](https://developer.android.com/studio). 
+
+The app is currently buildable for:
+- Android devices.
